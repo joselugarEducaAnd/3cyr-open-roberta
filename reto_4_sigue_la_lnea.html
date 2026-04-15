@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Reto 4: Sigue la línea | Controla de forma remota un rover lunar </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="José Luis García, a partir de un curso de ESERO Spain" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<link rel="stylesheet" type="text/css" href="udl-content.css" />
+<script type="text/javascript" src="udl-content.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Martel:wght@900&display=swap');
+#headerContent { font-family: 'Martel', serif!important; }
+</style> 
+<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-126207323-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	
+	  gtag('config', 'UA-126207323-1');
+	</script>	</head>
+<body class="exe-web-site" id="exe-node-48"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">Controla de forma remota un rover lunar</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Controla de forma remota un rover lunar</a></li>
+   <li><a href="1_introduccin.html" class="no-ch">1. Introducción</a></li>
+   <li><a href="2_el_simulador_de_robots_open_roberta_lab.html" class="no-ch">2. El simulador de robots "Open Roberta Lab"</a></li>
+   <li class="current-page-parent"><a href="3_retos_controla_de_forma_remota_un_robot.html" class="current-page-parent daddy">3. Retos: Controla de forma Remota un robot</a>
+   <ul>
+      <li><a href="reto_1_pruebas_de_movimiento_del_robot.html" class="no-ch">Reto 1: Pruebas de movimiento del Robot</a></li>
+      <li><a href="reto_2_explora_la_luna.html" class="no-ch">Reto 2: Explora la Luna</a></li>
+      <li><a href="reto_3_esquiva_obstculos.html" class="no-ch">Reto 3: Esquiva Obstáculos</a></li>
+      <li id="active"><a href="reto_4_sigue_la_lnea.html" class="active no-ch">Reto 4: Sigue la línea</a></li>
+   </ul>
+   </li>
+   <li><a href="acerca_de_este_curso.html" class="no-ch">Acerca de este curso</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="reto_3_esquiva_obstculos.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="acerca_de_este_curso.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">Reto 4: Sigue la línea</h1></header>
+<article class="iDevice_wrapper textIdevice em_iDevice em_iDevice_star_black" id="id88">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Aplica todos tus conocimientos</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta88_194_2" class="block iDevice_content">
+<div class="exe-text"><p>¡Sigue la Linea!. Descarga la superficie de la luna con una trayectoria trazada en línea y programa tu robot para que siga esa línea y no se salga jamás, ¿te atreves?</p>
+<p><img src="MoonSurface_line.jpeg" alt="" width="450" height="281" style="display: block; margin-left: auto; margin-right: auto;" /></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FileAttachIdeviceInc em_iDevice em_iDevice_assignment" id="id90">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Superficie de la Luna con trayectoria en línea</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta90_82" class="block iDevice_content">
+
+</div>
+<ul class='exeFileList'><li><a href='MoonSurface_line.jpeg' target='_blank'>MoonSurface_line.jpeg<span> (Ventana nueva)</span></a></li>
+</ul></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper UDLcontentIdevice em_iDevice" id="id109">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Actividad 8 - Siguiendo la línea</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta109_198_2" class="block iDevice_content">
+<div class="exe-udlContent exe-udlContent-expression"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Vamos a usar el sensor de color de nuestro robot para hacer que siga él solo la línea pintada en la superficie de la Luna. Te explico cómo podemos conseguirlo de una manera sencilla.</p>
+<p>Lo que haremos en realidad es que el robot se mantenga siempre <span style="color: #008000;"><strong>por el borde</strong></span> de la línea. Cuando pise la línea, el sensor detectará rojo y, cuando no la pise, no detectará rojo. Para hacer que el robot vaya <span style="color: #008000;"><strong>por el borde derecho de la línea</strong></span>, haremos lo siguiente:</p>
+<ul>
+<li>Cuando detecte el color <span style="color: #ff0000;"><strong>rojo</strong></span>, giraremos <span style="color: #008000;"><strong>hacia la derecha</strong></span>, para salirnos de la línea</li>
+<li>Cuando deje de detectar el color <span style="color: #ff0000;"><strong>rojo</strong></span>, giraremos <span style="color: #008000;"><strong>hacia la izquierda</strong></span>, para volver a meternos en la línea.</li>
+</ul>
+<p>Así, en realidad estaremos haciendo una trayectoria como esta:</p>
+<p><img src="or-siguelin.png" alt="" width="551" height="367" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p>En realidad el movimiento no será tan exagerado porque el robot reaccionará muy rápidamente, volviendo a la línea nada más salirse.</p>
+<p>Para que el robot avance a la vez que gira, tienes que usar un bloque llamado "<span style="color: #008000;"><strong>steer</strong></span>" (el bloque "girar" hace que el robot gire sobre sí mismo, sin avanzar, por lo que no nos sirve). En este bloque podemos indicar la velocidad de cada rueda por separado. Ten en cuenta que:</p>
+<ul>
+<li>Para girar a la <span style="color: #008000;"><strong>derecha</strong></span>, tienes que hacer que la rueda <span style="color: #008000;"><strong>izquierda</strong></span> se mueva más rápido que la <span style="color: #008000;"><strong>derecha</strong></span>.</li>
+<li>Para girar a la <span style="color: #008000;"><strong>izquierda</strong></span>, tienes que hacer que la rueda <span style="color: #008000;"><strong>derecha</strong></span> se mueva más rápido que la <span style="color: #008000;"><strong>izquierda</strong></span>.</li>
+</ul>
+<p>Intenta hacer el código necesario antes de ver la solución, ¡a ver si eres capaz! Recuerda que el robot debe estar continuamente comprobando si va bien o no, así que necesitarás un bloque de <span style="color: #008000;"><strong>repetir indefinidamente</strong></span>.</p>
+<p>Es posible que debas reposicionar a mano el robot sobre la línea para que comience a seguirla, lo importante es que, una vez empiece a seguirla, ya no la pierda nunca.</p>
+<p>Guarda tu trabajo con el nombre "<span style="color: #008000;"><strong>Act8</strong></span>". Te dejo una posible solución, aunque tú puedes usar diferentes valores de velocidades para ver cómo varía el funcionamiento.</p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2>Solución:</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="or-sol-siglin.png" alt="" width="601" height="267" style="display: block; margin-left: auto; margin-right: auto;"></p></div></div></section></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FileAttachIdeviceInc em_iDevice em_iDevice_assignment" id="id110">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Descarga el fondo del laberinto para la próxima actividad</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta110_82" class="block iDevice_content">
+<p>Aquí tienes el fondo que vas a necesitar para la actividad 9. Descárgalo y añádelo a tu proyecto de Open Roberta Lab.</p>
+</div>
+<ul class='exeFileList'><li><a href='Laberinto-Guiado.jpg' target='_blank'>Laberinto-Guiado.jpg<span> (Ventana nueva)</span></a></li>
+</ul></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper UDLcontentIdevice em_iDevice" id="id111">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Actividad 9 - Resuelve el laberinto</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta111_200_2" class="block iDevice_content">
+<div class="exe-udlContent exe-udlContent-expression"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Añade el fondo del laberinto que acabas de descargar a tu proyecto.</p>
+<p><img src="Laberinto-Guiado.jpg" alt="" width="450" height="300" style="display: block; margin-left: auto; margin-right: auto;">Ahora deberás hacer un programa que haga lo siguiente:</p>
+<ul>
+<li>El robot debe seguir la línea roja, <span style="color: #008000;"><strong>pero ahora siguiendo el borde izquierdo en vez del borde derecho</strong></span>. A ver si eres capaz de modificar el código de la actividad anterior para conseguirlo.</li>
+<li>Cuando llegue al final del laberinto (es decir, <span style="color: #008000;"><strong>cuando detecte el color verde</strong></span>):
+<ul>
+<li>Tiene que <span style="color: #008000;"><strong>detenerse</strong></span>.</li>
+<li>Tiene que <span style="color: #008000;"><strong>encender su luz de color verde</strong></span>.</li>
+<li>Debe <span style="color: #008000;"><strong>emitir tres pitidos seguidos:</strong></span> usa un bucle de <span style="color: #008000;"><strong>repetir 3 veces</strong></span> y mete dentro un bloque "<span style="color: #008000;"><strong>reproducir frecuencia/duración</strong></span>" para pitar <span style="color: #008000;"><strong>durante un segundo</strong></span> y otro de "<span style="color: #008000;"><strong>esperar</strong></span>" para esperar durante <span style="color: #008000;"><strong>medio segundo</strong></span>.</li>
+</ul>
+</li>
+</ul>
+<p>En esta ocasión no te voy a dar la solución, tendrás que probar tu código hasta que consigas que funcione correctamente.</p>
+<p>Guarda tu trabajo con el nombre "<span style="color: #008000;"><strong>Act9</strong></span>" cuando hayas terminado.</p></div></div></section></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="reto_3_esquiva_obstculos.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="acerca_de_este_curso.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<footer id="siteFooter">
+</footer></div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_style_js.js"></script></body></html>

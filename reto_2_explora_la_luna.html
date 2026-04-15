@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="exe_effects.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Reto 2: Explora la Luna | Controla de forma remota un rover lunar </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="José Luis García, a partir de un curso de ESERO Spain" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="exe_effects.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<link rel="stylesheet" type="text/css" href="udl-content.css" />
+<script type="text/javascript" src="udl-content.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Martel:wght@900&display=swap');
+#headerContent { font-family: 'Martel', serif!important; }
+</style> 
+<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-126207323-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	
+	  gtag('config', 'UA-126207323-1');
+	</script>	</head>
+<body class="exe-web-site" id="exe-node-10"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">Controla de forma remota un rover lunar</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Controla de forma remota un rover lunar</a></li>
+   <li><a href="1_introduccin.html" class="no-ch">1. Introducción</a></li>
+   <li><a href="2_el_simulador_de_robots_open_roberta_lab.html" class="no-ch">2. El simulador de robots "Open Roberta Lab"</a></li>
+   <li class="current-page-parent"><a href="3_retos_controla_de_forma_remota_un_robot.html" class="current-page-parent daddy">3. Retos: Controla de forma Remota un robot</a>
+   <ul>
+      <li><a href="reto_1_pruebas_de_movimiento_del_robot.html" class="no-ch">Reto 1: Pruebas de movimiento del Robot</a></li>
+      <li id="active"><a href="reto_2_explora_la_luna.html" class="active no-ch">Reto 2: Explora la Luna</a></li>
+      <li><a href="reto_3_esquiva_obstculos.html" class="no-ch">Reto 3: Esquiva Obstáculos</a></li>
+      <li><a href="reto_4_sigue_la_lnea.html" class="no-ch">Reto 4: Sigue la línea</a></li>
+   </ul>
+   </li>
+   <li><a href="acerca_de_este_curso.html" class="no-ch">Acerca de este curso</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="reto_1_pruebas_de_movimiento_del_robot.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="reto_3_esquiva_obstculos.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">Reto 2: Explora la Luna</h1></header>
+<article class="iDevice_wrapper textIdevice em_iDevice em_iDevice_puzzle_black" id="id170">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Superficie Lunar</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta170_114_2" class="block iDevice_content">
+<div class="exe-text"><p style="text-align: justify;">En este reto, nuestro robot está en la superficie de la Luna, y es un Rover Lunar. Para moverse en un entorno nuevo, los robots cuentan con sensores, que les dan información sobre el exterior. En este reto, vamos a utilizar el sensor de color de nuestro robot, para encontrar muestras en la superficie de la Luna.</p>
+<p>Resumen de actividades:</p>
+<ol>
+<li>Ejemplo paso a paso para añadir zonas de color y programar nuestro robot</li>
+<li>Añade más zonas de color, simulando las muestras de la superficie y programa el robot para que las encuentre todas</li>
+</ol>
+<p>¿Te atreves?</p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FileAttachIdeviceInc em_iDevice em_iDevice_assignment" id="id79">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Descarga el fondo de simulación</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta79_82" class="block iDevice_content">
+
+</div>
+<ul class='exeFileList'><li><a href='MoonSurface.jpg' target='_blank'>Superficie de la Luna<span> (Ventana nueva)</span></a></li>
+</ul></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice em_iDevice em_iDevice_info_black" id="id76">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Sube el fondo al simulador</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta76_192_2" class="block iDevice_content">
+<div class="exe-text"><p style="text-align: justify;">Para realizar estas actividades, es necesario tener el fondo simulación de la superficie de la Luna en Open Roberta Lab.</p>
+<p><img src="OpenRoberta29.png" alt="" width="2500" height="1146" /></p>
+<p><img src="OpenRoberta30.png" alt="" width="1354" height="511" /></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice em_iDevice" id="id68">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Actividad 4 - Paso a paso</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta68_205_2" class="block iDevice_content">
+<div class="exe-text"><p>Para simular las muestras que vamos recoger, vamos a utilizar <span style="color: #008000;"><strong>zonas de color</strong></span>. El simulador Open Roberta Lab nos permite añadir zonas de color a nuestro fondo de simulación. Vamos a ver paso a paso cómo añadir y encontrar una muestra con nuestro robot, para que aprendas a detectar colores con tu robot.</p>
+<div class="exe-fx exe-paginated">
+<h2>1. Añade una zona de color</h2>
+<p>Haz clic en el botón de control de simulación que nos permite añadir una zona de color. En este caso vamos a utilizar una zona de color <span style="color: #008000;"><strong>circular</strong></span>. Al hacer clic en el círculo se añade a nuestro fondo de simulación un círculo amarillo.</p>
+<p><img src="OpenRoberta17.png" alt="" width="1366" height="728" /></p>
+<h2>2. Configura la zona de color</h2>
+<p style="text-align: justify;">Podemos configurar esta zona de color para que sea más pequeña, y también moverla por todo el fondo de simulación. Vamos a poner el círculo de color a la derecha de nuestro robot. Podemos cambiar el color de la zona de color, haciendo clic en el botón colorear.</p>
+<table border="1" style="width: 100%;" class="exe-table">
+<tbody>
+<tr>
+<td style="width: 50%;"><img src="OpenRoberta18.png" alt="" width="707" height="473" /></td>
+<td style="width: 50%;"><img src="OpenRoberta19.png" alt="" width="712" height="476" /></td>
+</tr>
+</tbody>
+</table>
+<h2>3. Esperar hasta</h2>
+<p style="text-align: justify;">Ahora vamos a  programar nuestro robot para que siga hacia delante <strong><span style="color: #008000;">hasta que detecte la zona de color</span>,</strong> es decir nuestra muestra de la superficie Lunar.</p>
+<p style="text-align: justify;">Vamos a utilizar el bloque de acción <span style="color: #008000;">'<strong>mover hacia delante</strong>'</span> (en la categoría "<span style="color: #ff9900;"><strong>Acción</strong></span>") y el bloque de control <span style="color: #008000;">'<strong>Esperar hasta</strong>'</span>. (en la categoría "<span style="color: #ff6600;"><strong>Control</strong></span>") Ponemos estos bloques en nuestro entorno de programación</p>
+<p><strong><img src="OpenRoberta20.png" alt="" width="665" height="117" style="display: block; margin-left: auto; margin-right: auto;" /></strong></p>
+<h2>4. Obtener color del sensor de color</h2>
+<p><strong></strong>Configuramos nuestros bloques de programación:</p>
+<p><img src="OpenRoberta23.png" alt="" width="1251" height="219" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: justify;">Desplegamos el bloque verde "obtener" y, de entre toda la lista de opciones, seleccionamos '<span style="color: #008000;"><strong>color sensor de color</strong></span>'.</p>
+<p style="text-align: justify;">El bloque donde pone "verdadero" cambiará automáticamente a un bloque de color, donde seleccionamos el color <span style="color: #ff0000;"><strong>rojo</strong></span>.</p>
+<p style="text-align: justify;">De esta forma, le estamos diciendo a nuestro robot que siga hacia delante hasta que su sensor de color detecte el color rojo.</p>
+<table border="1" style="width: 100%;" class="exe-table">
+<tbody>
+<tr>
+<td style="width: 50%;"><img src="OpenRoberta21.png" alt="" width="548" height="518" style="display: block; margin-left: auto; margin-right: auto;" /></td>
+<td style="width: 50%;"><img src="OpenRoberta22.png" alt="" width="654" height="134" /></td>
+</tr>
+</tbody>
+</table>
+<h2>5. ¿Ha funcionado?</h2>
+<p>Cambiamos la velocidad para que nuestro robot vaya más rápido y comprobamos que la programación funciona.</p>
+<p><img src="OpenRoberta24.png" alt="" width="1348" height="563" /></p>
+</div>
+<p>Guarda tu trabajo con el nombre "<span style="color: #008000;"><strong>Act4</strong></span>"</p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper UDLcontentIdevice em_iDevice" id="id104">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Actividad 5 - Encuentra más muestras</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta104_197_2" class="block iDevice_content">
+<div class="exe-udlContent exe-udlContent-expression"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>¡Añade más zonas de color y programa a tu robot para que las encuentre todas! Aquí tienes un ejemplo.&nbsp;</p>
+<p><video width="900" height="375" style="display: block; margin-left: auto; margin-right: auto;" controls="controls">
+<source src="reto2_act2.mp4" type="video/mp4"></video></p>
+<p>Tienes que hacer algo parecido, <span style="color: #008000;"><strong>pero no igual</strong></span>. Coloca las zonas en otras partes de la luna y usa otros colores. Tu rover debe ir de una a otra y <span style="color: #008000;"><strong>tienes que poner como mínimo cuatro zonas de color</strong></span> (muestras).</p>
+<p>Cuando termines tu trabajo, guárdalo con el nombre "<span style="color: #008000;"><strong>Act5</strong></span>"</p></div></div></section></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="reto_1_pruebas_de_movimiento_del_robot.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="reto_3_esquiva_obstculos.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<footer id="siteFooter">
+</footer></div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_style_js.js"></script></body></html>

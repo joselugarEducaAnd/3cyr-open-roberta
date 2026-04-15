@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="exe_effects.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Reto 1: Pruebas de movimiento del Robot | Controla de forma remota un rover lunar </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="José Luis García, a partir de un curso de ESERO Spain" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="exe_effects.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<link rel="stylesheet" type="text/css" href="udl-content.css" />
+<script type="text/javascript" src="udl-content.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Martel:wght@900&display=swap');
+#headerContent { font-family: 'Martel', serif!important; }
+</style> 
+<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-126207323-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	
+	  gtag('config', 'UA-126207323-1');
+	</script>	</head>
+<body class="exe-web-site" id="exe-node-6"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">Controla de forma remota un rover lunar</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Controla de forma remota un rover lunar</a></li>
+   <li><a href="1_introduccin.html" class="no-ch">1. Introducción</a></li>
+   <li><a href="2_el_simulador_de_robots_open_roberta_lab.html" class="no-ch">2. El simulador de robots "Open Roberta Lab"</a></li>
+   <li class="current-page-parent"><a href="3_retos_controla_de_forma_remota_un_robot.html" class="current-page-parent daddy">3. Retos: Controla de forma Remota un robot</a>
+   <ul>
+      <li id="active"><a href="reto_1_pruebas_de_movimiento_del_robot.html" class="active no-ch">Reto 1: Pruebas de movimiento del Robot</a></li>
+      <li><a href="reto_2_explora_la_luna.html" class="no-ch">Reto 2: Explora la Luna</a></li>
+      <li><a href="reto_3_esquiva_obstculos.html" class="no-ch">Reto 3: Esquiva Obstáculos</a></li>
+      <li><a href="reto_4_sigue_la_lnea.html" class="no-ch">Reto 4: Sigue la línea</a></li>
+   </ul>
+   </li>
+   <li><a href="acerca_de_este_curso.html" class="no-ch">Acerca de este curso</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="3_retos_controla_de_forma_remota_un_robot.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="reto_2_explora_la_luna.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">Reto 1: Pruebas de movimiento del Robot</h1></header>
+<article class="iDevice_wrapper textIdevice em_iDevice em_iDevice_puzzle_black" id="id15">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Movimiento del robot</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta15_194_2" class="block iDevice_content">
+<div class="exe-text"><p style="text-align: justify;"><span style="font-weight: 400;">En este reto vamos a realizar pruebas de movimiento en un tablero cuadriculado, para cumplir los siguientes objetivos.</span></p>
+<ul>
+<li><span style="font-weight: 400;">Aprender cómo funciona nuestro simulador</span></li>
+<li><span style="font-weight: 400;">Aprender cómo reacciona el robot en cuanto a distancias y ángulos de giro.</span><span></span></li>
+</ul>
+<p style="text-align: justify;"><span style="font-weight: 400;">Este es nuestro Tablero. Simula la distribución de los diferentes elementos que podemos encontrar en una misión en la Luna. Puedes descargarlo en el enlace que encontrarás a continuación.</span></p>
+<table border="1" style="height: 755px; width: 100%;" class="exe-table">
+<tbody>
+<tr style="height: 755px;">
+<td style="width: 69.774%; text-align: center; height: 755px;"><span style="font-weight: 400;"><img src="TableroPruebasESERO.jpeg" alt="Tablero de pruebas ESERO. Basado en el recurso Misión en la Luna." title="Tablero de pruebas. Basado en el recurso Misión en la Luna" width="714" height="729" /><span style="font-size: 10pt;">Tablero de pruebas del robot. Basado en el recurso <a href="https://esero.es/recurso/mision-en-la-luna/">Misión en la Luna</a>.</span></span></td>
+<td style="width: 30.226%; height: 755px;">
+<p><span style="font-weight: 400;">A1: Punto de Aterrizaje</span></p>
+<p><span style="font-weight: 400;">C1: Base Lunar</span></p>
+<p><span style="font-weight: 400;"></span><span style="font-weight: 400;">D5: Hielo Lunar</span></p>
+<p><span style="font-weight: 400;">E2: Tanques de hidrógeno</span></p>
+<p><span style="font-weight: 400;">B4: Módulo de comunicaciones</span></p>
+<p><span style="font-weight: 400;"></span><span style="font-weight: 400;">C3: Obstáculo, cráter</span></p>
+</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FileAttachIdeviceInc em_iDevice em_iDevice_assignment" id="id54">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Descarga el Tablero de pruebas</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta54_82" class="block iDevice_content">
+<p>Para utilizar el tablero en Open Roberta Lab, es necesario descargarlo en formato .jpg. Cuando pulses en el fichero, se abrirá la imagen en una ventana nueva. Pulsa sobre ella con el botón derecho del ratón y selecciona "Guardar imagen" para descargarla en tu ordenador.</p>
+</div>
+<ul class='exeFileList'><li><a href='TableroPruebasESERO.jpeg' target='_blank'>Tablero pruebas ESERO (Para Open Roberta Lab)<span> (Ventana nueva)</span></a></li>
+</ul></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice em_iDevice em_iDevice_info_black" id="id57">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Sube el tablero al simulador</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta57_195_2" class="block iDevice_content">
+<div class="exe-text"><p style="text-align: justify;">Para tener el tablero de pruebas subido a Open Roberta Lab como fondo de simulación, usa el botón "<span style="color: #008000;"><strong>Subir un nuevo fondo de simulación</strong></span>" y selecciona la imagen que acabas de descargar. Estará en la carpeta de "<span style="color: #008000;"><strong>Descargas</strong></span>".</p>
+<p><img src="OpenRoberta07.png" alt="" width="2500" height="1146" /></p>
+<p><img src="OpenRoberta08.png" alt="" width="2500" height="1063" /></p>
+<p></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper UDLcontentIdevice em_iDevice" id="id100">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Actividad 1 - Encuentra el camino a la base</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta100_194_2" class="block iDevice_content">
+<div class="exe-udlContent exe-udlContent-expression"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><span style="color: #008000;"><strong>Objetivo:</strong> </span>Tenemos que programar nuestro robot para que vaya desde el <span style="color: #008000;"><strong>punto de aterrizaje (A3)</strong> </span>a la <span style="color: #008000;"><strong>base Lunar (C1)</strong></span>, por tanto, nuestra misión es:</p>
+<ul>
+<li>Salida: Punto de aterrizaje A3</li>
+<li>Destino: Base lunar C1</li>
+</ul>
+<p>Hay muchos caminos posibles para llegar de A3 a C1. Aquí te explico paso a paso como hacerlo por este camino en concreto:</p>
+<p><span style="font-weight: 400;"><img src="tableroPruebasR1.jpeg" width="450" height="455" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<div class="exe-fx exe-paginated">
+<h2>Paso 1: Posición inicial</h2>
+<p>Coloca el robot en la posición inicial A3 arrastrándolo con el ratón.</p>
+<p><img src="OpenRoberta09.png" width="1457" height="989" style="display: block; margin-left: auto; margin-right: auto;"><strong></strong></p>
+<h2><strong>Paso 2: Mover hacia delante</strong></h2>
+<p style="text-align: justify;">Inserta un bloque de movimiento hacia delante, y haz pruebas para saber qué distancia necesita recorrer para llegar a la siguiente casilla. Una velocidad del 70 % es aceptable. La distancia a recorrer para llegar a la siguiente casilla depende del equipo y tamaño de pantalla que estemos utilizando. <span style="color: #008000;"><strong>Realiza varias pruebas para encontrar la distancia correcta</strong></span>.</p>
+<p><img src="OpenRoberta10.png" width="1168" height="469"></p>
+<h2>Paso 3: Gira a la derecha</h2>
+<p style="text-align: justify;">Añade un bloque de programación para girar. Una vez hemos llegado a la siguiente casilla, tenemos que girar a la derecha, para que nuestro robot siga su camino.</p>
+<p><img src="OpenRoberta11.png" width="427" height="170" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2>Paso 4: Vuelve a la posición inicial</h2>
+<p style="text-align: justify;">Para poner de nuevo el robot en la posición inicial y ver si nuestra programación va bien, es necesario pulsar el botón '<strong>Posición inicial</strong>' y después ponerlo de nuevo en la casilla de salida A3.</p>
+<p><strong><img src="OpenRoberta12.png" width="2500" height="829"></strong></p>
+<h2><strong>Paso 5: Continúa hasta tu destino</strong></h2>
+<p style="text-align: justify;">Añade más bloques de programación de mover hacia delante y girar, para llegar a nuestra casilla de destino. Recuerda probar con los valores que mejor te funcionen. No tienen por qué ser los mimos de la imagen.</p>
+<p><strong><img src="OpenRoberta13.png" width="1178" height="507"></strong></p>
+<h2><strong>Paso Final: guarda tu trabajo</strong></h2>
+<p><strong>Cuando hayas terminado esta ruta (que llamaremos <span style="color: #008000;">RUTA 1</span>) y todo funcione correctamente, guarda el proyecto con el nombre de "<span style="color: #008000;">Act1Ruta1</span>". Para ello, despliega el menú "editar" y selecciona "guardar como ..."</strong></p>
+<p><strong><img src="or-guardar.png" alt="" width="799" height="464" style="display: block; margin-left: auto; margin-right: auto;"></strong></p>
+</div>
+<p>Tras haber completado la ruta 1 con ayuda, ahora es tu turno para programar rutas diferentes en tu rover.</p>
+<p>Tienes que crear un nuevo proyecto para cada una de las rutas que te pongo a continuación. Para crear un nuevo proyecto, despliega el menú "<span style="color: #008000;"><strong>editar</strong></span>" y selecciona "<span style="color: #008000;"><strong>nuevo ...</strong></span>".</p>
+<p><img src="OR-NUEVO.png" alt="" width="350" height="163" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p>Cuando termines cada programa, guárdalos con los nombres "<span style="color: #008000;"><strong>Act1Ruta2</strong></span>, <span style="color: #008000;"><strong>Act1Ruta3</strong></span> y&nbsp;<span style="color: #008000;"><strong>Act1Ruta4</strong></span>" respectivamente:</p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.33%; text-align: center;"><span style="color: #008000;"><strong>RUTA 2</strong></span></td>
+<td style="width: 33.33%; text-align: center;"><span style="color: #008000;"><strong>RUTA 3</strong></span></td>
+<td style="width: 33.33%; text-align: center;"><span style="color: #008000;"><strong>RUTA 4</strong></span></td>
+</tr>
+<tr>
+<td style="width: 33.33%;"><img src="tableroPruebasR1_S2.jpeg" alt="" width="400" height="404" style="display: block; margin-left: auto; margin-right: auto;"></td>
+<td style="width: 33.33%;"><img src="tableroPruebasR1_S3.jpeg" alt="" width="400" height="404"></td>
+<td style="width: 33.33%;"><img src="tableroPruebasR1_S4.jpeg" alt="" width="400" height="404" style="display: block; margin-left: auto; margin-right: auto;"></td>
+</tr>
+</tbody>
+</table>
+<p>La actividad estará completa cuando hayas guardado los 4 programas correspondientes a las 4 rutas.</p></div></div></section></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper UDLcontentIdevice em_iDevice" id="id101">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Actividad 2 - Recoge las muestras de hielo</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta101_195_2" class="block iDevice_content">
+<div class="exe-udlContent exe-udlContent-expression"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><span style="color: #008000;"><strong>Objetivo:&nbsp;</strong></span>programar el robot para que vaya desde la base Lunar C1, pase por las muestras de hielo, D5 y vuelva a la base. Por tanto, el robot tiene que hacer la siguiente trayectoria:</p>
+<ul>
+<li>Salir desde la Base Lunar, casilla&nbsp; C1</li>
+<li>Ir hasta la casilla D5 para tomar muestras de hielo</li>
+<li>Volver a la casilla C1, a la base Lunar</li>
+</ul>
+<p>Para lograr este objetivo hay muchas soluciones dependiendo del camino, al igual que la actividad anterior. En esta ocasión solo tendrás que programar una ruta. Intenta buscar la más óptima (la que requiera usar menos bloques para completarla).</p>
+<p>Cuando termines tu programa, guarda el proyecto con el nombre "<span style="color: #008000;"><strong>Act2</strong></span>"</p></div></div></section></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper UDLcontentIdevice em_iDevice" id="id102">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Actividad 3 - Recarga el combustible</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta102_196_2" class="block iDevice_content">
+<div class="exe-udlContent exe-udlContent-expression"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><span style="color: #008000;"><strong>Objetivo:</strong> </span>programar el robot para que vaya desde la base Lunar C1, a por las bombonas de hidrógeno, E2, recargue el combustible del módulo de comunicaciones, B4 y vuelva a la base, sin pasar por encima del cráter. La ruta, paso a paso, deberá ser:</p>
+<ul>
+<li>Salir desde la Base Lunar, casilla&nbsp; C1&nbsp;</li>
+<li>Coger las bombonas de hidrógeno de la casilla E2</li>
+<li>Recargar el combustibe del módulo de comunicaciones, en la casilla B4</li>
+<li>Volver a la casilla C1, a la base Lunar</li>
+</ul>
+<p>Para lograr este objetivo hay muchas soluciones. Como en la actividad anterior, intenta buscar la más óptima.</p>
+<p>Guarda tu trabajo con el nombre "<span style="color: #008000;"><strong>Act3</strong></span>".</p></div></div></section></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="3_retos_controla_de_forma_remota_un_robot.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="reto_2_explora_la_luna.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<footer id="siteFooter">
+</footer></div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_style_js.js"></script></body></html>

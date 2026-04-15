@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="exe_effects.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Reto 3: Esquiva Obstáculos | Controla de forma remota un rover lunar </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="José Luis García, a partir de un curso de ESERO Spain" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="exe_effects.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Martel:wght@900&display=swap');
+#headerContent { font-family: 'Martel', serif!important; }
+</style> 
+<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-126207323-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	
+	  gtag('config', 'UA-126207323-1');
+	</script>	</head>
+<body class="exe-web-site" id="exe-node-15"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">Controla de forma remota un rover lunar</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Controla de forma remota un rover lunar</a></li>
+   <li><a href="1_introduccin.html" class="no-ch">1. Introducción</a></li>
+   <li><a href="2_el_simulador_de_robots_open_roberta_lab.html" class="no-ch">2. El simulador de robots "Open Roberta Lab"</a></li>
+   <li class="current-page-parent"><a href="3_retos_controla_de_forma_remota_un_robot.html" class="current-page-parent daddy">3. Retos: Controla de forma Remota un robot</a>
+   <ul>
+      <li><a href="reto_1_pruebas_de_movimiento_del_robot.html" class="no-ch">Reto 1: Pruebas de movimiento del Robot</a></li>
+      <li><a href="reto_2_explora_la_luna.html" class="no-ch">Reto 2: Explora la Luna</a></li>
+      <li id="active"><a href="reto_3_esquiva_obstculos.html" class="active no-ch">Reto 3: Esquiva Obstáculos</a></li>
+      <li><a href="reto_4_sigue_la_lnea.html" class="no-ch">Reto 4: Sigue la línea</a></li>
+   </ul>
+   </li>
+   <li><a href="acerca_de_este_curso.html" class="no-ch">Acerca de este curso</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="reto_2_explora_la_luna.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="reto_4_sigue_la_lnea.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">Reto 3: Esquiva Obstáculos</h1></header>
+<article class="iDevice_wrapper textIdevice em_iDevice" id="id177">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">¿Hay obstáculos?</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta177_128_2" class="block iDevice_content">
+<div class="exe-text"><p style="text-align: justify;">En este reto vamos a utilizar el sensor de ultrasonidos para saber si hay un obstáculo cerca de nuestro robot, en la superficie de la Luna. Tenemos que programar nuestro robot para esquive todos los obstáculos que encuentre a su paso.</p>
+<p style="text-align: justify;">Primero vamos a hacer una actividad para recordar el funcionamiento de los bucles "<span style="color: #008000;"><strong>repetir</strong></span>" y de los bloques "<span style="color: #008000;"><strong>si/si no</strong></span>", que ya conoces de otros entornos de programación como Scratch.</p>
+<p></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice em_iDevice em_iDevice_info_black" id="id77">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Aviso!</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta77_193_2" class="block iDevice_content">
+<div class="exe-text"><p>Para realizar estas actividades es necesario tener el fondo de simulación de la superficie de la Luna en Open Roberta Lab.</p>
+<p><img src="OpenRoberta29.png" alt="" width="2500" height="1146" /></p>
+<p><img src="OpenRoberta30.png" alt="" width="1354" height="511" /></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FileAttachIdeviceInc em_iDevice em_iDevice_assignment" id="id85">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">¿Has perdido la imagen de la superficie de la Luna?</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta85_82" class="block iDevice_content">
+<p>Descargála de nuevo</p>
+</div>
+<ul class='exeFileList'><li><a href='MoonSurface.jpg' target='_blank'>Descargar Superficie de la Luna<span> (Ventana nueva)</span></a></li>
+</ul></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice em_iDevice" id="id80">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Actividad 6 - Tomando decisiones</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta80_196_2" class="block iDevice_content">
+<div class="exe-text"><p style="text-align: justify;">Para que nuestro robot pueda decidir entre varias opciones dependiendo de su entorno, utilizamos sentencias "<span style="color: #008000;"><strong>if/else</strong></span>". Una sentencia es una instrucción que definimos para programar nuestro robot. La sentencia "if/else" (en castellano "si/si no") consiste en dos condiciones:</p>
+<ul>
+<li>Si ocurre la condición A, nuestro robot hace una cosa</li>
+<li>Si NO ocurre la condición A, nuestro robot hará otra cosa distinta</li>
+</ul>
+<p style="text-align: justify;">La sentencia if/else se utiliza dentro del bucle '<span style="color: #008000;"><strong>Hacer indefinidamente</strong></span>'. Si el bucle no está, el robot sólo comprobará que se cumple la condición una vez, y nuestro objetivo es que el robot esté <span style="color: #008000;"><strong>continuamente comprobando</strong></span> la condición.</p>
+<p>Vamos a realizar un ejemplo paso a paso: queremos que nuestro robot siga hacia delante si el sensor de color marca blanco, y si el sensor de color no marca blanco, que gire a la derecha.</p>
+<div class="exe-fx exe-paginated">
+<h2>1. Añadimos un bloque de color blanco, que cubra debajo del robot</h2>
+<p><img src="OpenRoberta51.jpeg" width="822" height="746" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<h2>2. Añadimos el bloque de programación '<strong>Si, hacer, sino</strong>'</h2>
+<p>Este bloque está dentro de '<span style="color: #008000;"><strong>Control</strong></span>'. Para saber cuál es el estado de nuestro sensor de color, tenemos que añadir en la línea del <span style="color: #008000;"><strong>SI</strong></span>, un bloque igual (<span style="color: #008000;"><strong>=</strong></span>) de la categoría "<span style="color: #008000;"><strong>Lógica"</strong></span>.</p>
+<p><img src="OpenRoberta46.png" alt="" width="1291" height="574" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Quedando nuestro programación así</p>
+<p><img src="OpenRoberta39.jpeg" alt="" width="463" height="223" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<h2>3. Añadir el bloque para comprobar el estado del sensor de color</h2>
+<p>Tenemos que incluir el bloque '<strong><span style="color: #008000;">obtener el color del sensor de color</span>', </strong>y poner que sea igual a blanco. A continuación, añadimos los bloques de movimiento:</p>
+<ul>
+<li style="text-align: justify;">Si el sensor de color es igual a blanco, hacer mover hacia delante</li>
+<li style="text-align: justify;">Si no, girar a la derecha</li>
+</ul>
+<p><img src="OpenRoberta47.png" alt="" width="1161" height="571" /></p>
+<p><img src="OpenRoberta48.png" alt="" width="886" height="486" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<h2>4. ¿Qué pasa si le damos al play?</h2>
+<p style="text-align: justify;">Si le damos al Play, veremos que nuestro robot no se mueve, ya que ha comprobado que el sensor de color marca blanco <span style="color: #008000;"><strong>una sola vez</strong>.</span></p>
+<p style="text-align: justify;">Para que funcione, tenemos que añadir el bloque, '<span style="color: #008000;"><strong>hacer indefinidamente</strong></span>' y colocar la condición, dentro del bucle. ¿Funciona bien ahora? el resultado debe ser que nuestro robot queda atrapado dentro de la zona blanca, ya que si detecta cualquier otro color, gira.</p>
+<p><img src="OpenRoberta44.jpeg" alt="" width="619" height="227" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>
+<p>Guarda el proyecto con el nombre "<span style="color: #008000;"><strong>Act6Ejemplo</strong></span>"</p>
+<p>Una vez hecho el ejemplo paso a paso, llega el momento de que hagas una actividad por tu cuenta.</p>
+<p>Crea un nuevo proyecto y coloca <span style="color: #008000;"><strong>varias zonas de colores</strong></span>. Programa tu robot para que siga caminos diferentes o realice diferentes acciones según el color que detecta. Por ejemplo, reproduzca diferentes sonidos según el color que detecta, de esta forma podremos saber qué tipo de muestra ha encontrado nuestro robot.</p>
+<p>Para añadir <span style="color: #008000;"><strong>más condiciones y acciones a nuestro bucle</strong></span>, hacemos clic en el símbolo más <span style="color: #008000;"><strong>(+)</strong></span> que aparece en bloque de programación si/hacer/sino. Puedes añadir tantas condiciones como quieras, una por cada zona de color. Debes utilizar un <span style="color: #008000;"><strong>mínimo de tres</strong></span>.</p>
+<p>Cuando hayas terminado, guarda el proyecto con el nombre "<span style="color: #008000;"><strong>Act6Reto</strong></span>"</p></div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbackbutton" value="¿Quieres un ejemplo?" /></div><div class="feedback js-feedback js-hidden"><p>Hemos programado nuestro robot para que haga tres acciones diferentes dependiendo del color que detecte:</p>
+<ul>
+<li>Si el color es <span style="color: #0000ff;"><strong>azul</strong></span>, se reproduce un sonido de una determinada frecuencia</li>
+<li>Si el color es <span style="color: #99cc00;">amarillo</span>, el robot gira</li>
+<li>Si el color es <span style="color: #008000;">verde</span>, se reproduce una corchea</li>
+</ul>
+<p><img src="OpenRoberta33.png" width="636" height="419" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><video width="900" height="240" style="display: block; margin-left: auto; margin-right: auto;" controls="controls">
+<source src="Open_Roberta_Lab_-_Google_Chrome_2022-03-03_17-28-58.mp4" type="video/mp4" /></video></p>
+<p>Durante la simulación, podemos mover el robot para verificar que cuando detecta un color, realiza la acción que hemos programado.</p>
+<p><span style="color: #008000;"><strong>¡Recuerda no copiar tal cual el ejemplo para hacer tu actividad!</strong></span></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice em_iDevice em_iDevice_puzzle_black" id="id72">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Actividad 7 - Esquiva todos los obstáculos en la superficie de la Luna</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta72_209_2" class="block iDevice_content">
+<div class="exe-text"><p style="text-align: justify;">Vamos a utilizar la opción de Open Roberta Lab de incluir obstáculos en nuestro fondo de simulación para programar nuestro robot y que los esquive. De esta forma, nuestro robot podrá explorar la Luna sin sufrir ningún accidente.</p>
+<div class="exe-fx exe-paginated">
+<h2>1. Añade obstáculos</h2>
+<p style="text-align: justify;">Haz clic en el botón '<strong>añadir obstáculos</strong>' de Open Roberta Lab y añade uno al entorno de simulación. Puedes cambiarlo de color, haciendo clic en '<strong>colores</strong>'. En este ejemplo, hemos cambiado el color a gris. También puedes cambiarlo de sitio y cambiar su tamaño.</p>
+<table border="1" style="height: 767px; width: 100%;" class="exe-table" cellpadding="0">
+<tbody>
+<tr style="height: 760px;">
+<td style="width: 100%; height: 747px;"><img src="OpenRoberta52.jpeg" alt="" width="809" height="740" style="display: block; margin-left: auto; margin-right: auto;" /></td>
+</tr>
+<tr style="height: 20px;">
+<td style="width: 100%; height: 20px;"><img src="OpenRoberta53.jpeg" alt="" width="819" height="739" style="display: block; margin-left: auto; margin-right: auto;" /></td>
+</tr>
+</tbody>
+</table>
+<h2>2. Añade más obstáculos</h2>
+<p style="text-align: justify;">Añade varios obstáculos, simulando el terreno de la Luna. En este ejemplo hemos añadido uno circular y dos cuadrados. También, les hemos cambiado el color para que sean grises.</p>
+<p><img src="OpenRoberta54.jpeg" width="818" height="740" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<h2>3. Sigue hacia delante y gira si hay un obstáculo</h2>
+<p style="text-align: justify;">Vamos a programar el robot para que esquive todos los obstáculos. Necesitamos crear un bucle, en el que nuestro robot está comprobando siempre si su sensor de ultrasonidos detecta algún obstáculo; y si lo detecta, reaccionar ante ese obstáculo, girando. Nuestra distancia de seguridad es de 30 cm, nuestro robot no puede acercarse más a un obstáculo.</p>
+<p style="text-align: justify;">Para este objetivo, tenemos que utilizar un bucle y una sentencia if/else, que hemos visto anteriormente. Nuestro robot tiene que:</p>
+<ul>
+<li style="text-align: justify;">Cumplir indefinidamente
+<ul>
+<li style="text-align: justify;">Obtener distancia del sensor de ultrasonidos, y comprobar que sea, menor o igual a 30 cm. </li>
+<li style="text-align: justify;">Si es mayor que 30 cm, seguir hacia delante</li>
+<li style="text-align: justify;">Si es menor o igual 30 cm, girar a la derecha</li>
+</ul>
+</li>
+</ul>
+<p><img src="OpenRoberta49.jpeg" alt="" width="735" height="221" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Puedes probar a poner otro valor de distancia mínima para evitar los obstáculos.</p>
+</div>
+<p>Guarda tu trabajo con el nombre de "<span style="color: #008000;"><strong>Act7Ejemplo</strong></span>".</p>
+<h1><span style="color: #008000;">Mejora tu proyecto</span></h1>
+<p>Haz una copia del proyecto, guardándolo de nuevo pero con otro nombre: "<span style="color: #008000;"><strong>Act7Mejora</strong></span>". (<em>OJO: para no perder el proyecto anterior, recuerda utilizar la opción "guarda como ..." y no la opción "guardar" a secas</em>).</p>
+<p>En este nuevo proyecto, añade los bloques necesarios para que tu robot avise de que se ha encontrado un obstáculo y que va a girar. Para ello, usarás la luz de señalización (brick light) y el altavoz del robot. Modifica el código para que:</p>
+<ul>
+<li>Cuando se detecte un obstáculo:
+<ul>
+<li>El robot enciende su luz en color <span style="color: #ff0000;"><strong>rojo</strong></span> (usa el bloque "<span style="color: #008000;"><strong>turn brick light color</strong></span>", que encontrarás en los bloques de acción del robot)</li>
+<li>El robot emite una señal acústica de alarma (para usar durante las pruebas. ¿Crees que sería útil en la Luna?). Usa el bloque "<span style="color: #008000;"><strong>reproducir frecuencia/duración</strong></span>", que encontrarás en los bloques de acción.
+<ul>
+<li>El valor de la frecuencia es el tono del sonido. Puedes dejar el que viene por defecto (300).</li>
+<li>El valor de la duración es en milisegundos. pon el valor necesario para que la alarma suene durante medio segundo.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Mientras no se detecte ningún obstáculo:
+<ul>
+<li>El robot enciende su luz en color <span style="color: #008000;"><strong>verde</strong></span>.</li>
+<li>No se emite ninguna señal acústica.</li>
+</ul>
+</li>
+</ul>
+<p>Cuando termines y hayas comprobado que va todo bien, acuérdate de guardar los cambios en tu nuevo proyecto "Act7Mejora", desplegando el menú "<span style="color: #008000;"><strong>editar</strong></span>" y seleccionando (ahora sí) la opción "<span style="color: #008000;"><strong>guardar</strong></span>".</p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="reto_2_explora_la_luna.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="reto_4_sigue_la_lnea.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<footer id="siteFooter">
+</footer></div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_style_js.js"></script></body></html>
